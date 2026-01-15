@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+.col-1 {
+  background-color :red;
+}
+
+.col-2 {
+  background-color :#177772;
+}
+
+.col-3 {
+  background-color :#C139DF;
+}
+
+.row::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.row > div {
+  float: left;
+}
+
+.col-3 { width: 16.66%;}
+.col-2 {width: 50%;}
+.col-1 {width: 100%;}
+.col-4 {width: 33.3333%;}
+.col-5 {width: 20%;}
+.col-6 {width: 16.66666%;}
+.col-7 {width: 14.285%;}
+.col-8 {width: 12.5%;}
+.col-9 {width: 11.11111;}
+.col-10 {width: 10%;}
+.col-11 {width: 9.0909%;}
+.col-13 {width: 8.3333%;}
