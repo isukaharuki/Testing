@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Function</title>
+  
+  <style>
+  
+  #myText {
+    display: inline;
+  }
+  
+  #textCount {
+    display: inline;
+  }
+  
+  #mainCon {
+    color: red;
+  }
+  
+  </style>
+  
+  
+  
+</head>
+
+<body>
+  
+  <main id="mainCon">
+    <button onclick="changeBg(this)" >Click me to change color</button>
+  </main>
+  
+  <input type="text" id="inputText">
+  <button onclick="toShowText()">Click to show</button>
+  <h1 id="result"></h1>
+  
+  
+  <textarea oninput="textChange()" placeholder="Type here..." id="myText" cols="30" rows="5"></textarea>
+  <p id="textCount"></p>
+  
+  
+  
+  
+  <script>
+    let mainCon = document.getElementById('mainCon');
+    function changeBg (color) {
+        const currentColor = color.style.color;
+        if (currentColor == red) {
+          color.style.color = "blue"
+        } else {
+          color.style.color = "red"
+        };
+          
+        </style>
+    }
+    
+    
+    function toShowText() {
+      let inputText = document.getElementById('inputText').value;
+      document.getElementById('result').innerHTML = inputText;
+    }
+    
+    
+    
+    function textChange () {
+      let myTextValue = document.getElementById('myText').value;
+      document.getElementById('textCount').innerHTML = myTextValue.length;
+    }
+    
+    
+    
+    
+  </script>
+</body>
+
+</html>
